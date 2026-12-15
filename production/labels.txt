@@ -1,0 +1,33 @@
+layers|Same area, different depth|Avascular epidermis|Vessels in the dermis|Fat beneath the skin
+sun|Mild sunburn|Epidermis only|Color varies with skin tone|Basal cells renew the surface
+blister|Upper dermis|Fluid lifts the epidermis|Sensitive nerve endings|Surviving epithelial cells
+deep|Reticular dermis|Fewer cell reserves|Reduced sensation|Greater risk of scarring
+full|Entire dermis lost|Numb center, painful edges|Repair from the margins|A graft can restore coverage
+area|Front and back views|Count partial and full thickness|Whole arm 9%  +  anterior trunk 18%|Adult estimate   9% + 18% = 27%
+leak|Fluid leaves a vessel|Interstitial edema|Circulating volume falls|Loss of barrier function
+graft|Local sources of epithelium|A wide defect|Autograft from the same person|Vessels connect to the graft
+cut|Depth of a scrape|Epidermal repair|Dermal bleeding|Two tissues need repair
+clot|Vascular response|Platelet plug|Fibrin reinforces the plug|Clot below, scab at the surface
+immune|Warmth and swelling|A white cell exits the vessel|Phagocytosis and signaling|Inflammation can be sterile
+matrix|Fibroblasts enter the gap|Collagen deposition|Cells, matrix and new vessels|A foundation for repair
+sprout|Oxygen demand|Endothelial sprouts|Capillary loops|Perfusion supports healing
+close|Migrating keratinocytes|Cell division|Wound contraction|The sheets meet
+scar|Collagen turnover|Bundles reorganize|Fewer small vessels|Strength recovers gradually
+keloid|Original wound margins|Hypertrophic scar|Keloid extends past the marks|Compare the boundaries
+sense|Muscles release heat|Blood transports heat|Thermoreceptors send input|Hypothalamic control
+dilate|Smooth muscle relaxes|Skin blood flow rises|Heat moves to cooler surroundings|Flow changes beneath the surface
+sweat|Coil, duct and pore|Sympathetic input|Water reaches the skin|Liquid must evaporate to cool
+vapor|Water molecules escape|Skin supplies energy|High humidity slows evaporation|Less heat escapes
+exchange|Heat moves down a gradient|Radiation • infrared energy|Conduction • direct contact|Convection • moving fluid
+narrow|Cold exposure|Smooth muscle contracts|Less blood near the surface|Core heat is conserved
+shiver|Skeletal muscle|Contractions release heat|Shivering subsides|Negative feedback
+balance|Same reading, different responses|Fever • higher set point|Hyperthermia • heat builds up|Cooling capacity can decline with age
+follicle|Exposed shaft|Root inside a follicle|Papilla within the bulb|Matrix cells produce the hair
+cycle|Anagen • growth|Catagen • regression   /   Telogen • rest|Asynchronous cycles|Progressively finer hairs
+goose|Cold stimulus|Arrector pili muscle|Hair tilts upright|Limited insulation
+oil|Sebaceous lobules|Holocrine secretion|Oil enters the follicle|Lubrication
+acne|Oil and shed cells|A plug blocks the outlet|Inflammation|Regions rich in sebaceous glands
+apocrine|Duct enters a follicle|Puberty and emotional stress|Bacteria contribute to odor|Follow the duct
+nail|Plate above the bed|Proximal fold|Matrix under the fold|M = matrix   /   NB = nail bed
+grow|Growth toward the free edge|Lunula • visible matrix|A firm backing for fine touch|Sensitive nail bed
+groove|Matrix activity slows|A groove moves with the plate|Growth resumes at the base|Living cells produce keratin

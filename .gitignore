@@ -1,0 +1,7 @@
+Video/
+production/cache/
+__pycache__/
+.netlify/
+*.onnx
+*.bin
+*.zip

@@ -1,0 +1,135 @@
+{
+  "slug": "wound_healing",
+  "title": "Wound healing",
+  "sub": "From clot to scar",
+  "scenes": [
+    [
+      "A cut reaches the dermis",
+      "A cut reaches the dermis",
+      [
+        "Why can one scrape stay dry while another leaves a spot of blood?",
+        "A shallow scrape confined to the epidermis misses blood vessels. Basal cells can divide to replace lost cells.",
+        "Watch what changes when the cut reaches the vascular dermis.",
+        "A deeper wound needs both a new surface and a repair of its supporting tissue."
+      ]
+    ],
+    [
+      "Hemostasis",
+      "Hemostasis",
+      [
+        "A damaged vessel briefly narrows, slowing blood loss.",
+        "Platelets stick to the injured site and gather into a plug.",
+        "Fine strands of fibrin then reinforce that plug and trap red blood cells.",
+        "The clot helps seal the leak. At the surface, dried material can form a scab."
+      ]
+    ],
+    [
+      "Inflammation",
+      "Inflammation",
+      [
+        "Nearby vessels widen and become more permeable. Extra blood flow brings warmth, and escaping fluid contributes to swelling.",
+        "Watch the pale cell squeeze through the vessel wall.",
+        "Neutrophils arrive early. Macrophages engulf debris and release signals that help organize repair.",
+        "Inflammation can occur even in a clean wound."
+      ]
+    ],
+    [
+      "Granulation tissue",
+      "Granulation tissue",
+      [
+        "The next phase overlaps with inflammation. Look at the spindle-shaped fibroblasts moving into the gap.",
+        "They deposit collagen and other components of the extracellular matrix.",
+        "This loose framework, together with new vessels and repair cells, forms granulation tissue.",
+        "The wound now has a living foundation for a new surface."
+      ]
+    ],
+    [
+      "Angiogenesis",
+      "Angiogenesis",
+      [
+        "Building new tissue costs energy. How do oxygen and nutrients reach the center of the gap?",
+        "Endothelial cells sprout from existing vessels and grow toward signals in the wound.",
+        "As branches connect, blood can flow through new capillary loops.",
+        "A poor blood supply can slow this part of repair."
+      ]
+    ],
+    [
+      "Closing the surface",
+      "Closing the surface",
+      [
+        "Look beneath the temporary crust. Keratinocytes migrate inward from both edges.",
+        "Cell division behind the advancing fronts supplies more cells.",
+        "Deeper in the wound, myofibroblasts pull on the matrix and draw the edges closer.",
+        "When the sheets meet, the barrier begins to recover. The tissue below is still changing."
+      ]
+    ],
+    [
+      "Remodeling",
+      "Remodeling",
+      [
+        "A closed wound can still be weak. Over weeks and months, collagen is broken down and replaced.",
+        "Watch the loose strands become thicker bundles that better resist tension.",
+        "Many of the extra vessels regress as the scar matures.",
+        "Even a mature scar usually has less tensile strength than the original skin."
+      ]
+    ],
+    [
+      "When a scar expands",
+      "When a scar expands",
+      [
+        "Keep track of the two marks at the edges of the original wound.",
+        "A hypertrophic scar stays within those boundaries.",
+        "A keloid can extend beyond them as excess collagen accumulates.",
+        "To distinguish these patterns, compare the footprint of the scar with the size of the original injury."
+      ]
+    ]
+  ],
+  "experiments": [
+    "There are no vessels in the epidermis to break. Surviving keratinocytes can replace the missing surface without a large dermal scar.",
+    "The platelet plug lacks a reinforcing mesh. Blood cells are less securely trapped and the seal is less stable.",
+    "Oxygen delivery to the center could fall. Fibroblasts and migrating cells need energy, so repair could take longer.",
+    "That pattern fits a hypertrophic scar. Extension into previously uninjured skin is the clue that favors a keloid."
+  ],
+  "problems": [
+    [
+      "A small scrape",
+      "What if only the outer epidermis is scraped away?",
+      0
+    ],
+    [
+      "A fragile plug",
+      "What if platelets gather but very little fibrin forms?",
+      1
+    ],
+    [
+      "Fewer sprouts",
+      "How would fewer new vessels affect a deep wound?",
+      4
+    ],
+    [
+      "A raised scar",
+      "What if a thick scar stays inside the original borders?",
+      7
+    ]
+  ],
+  "keys": [
+    "cut",
+    "clot",
+    "immune",
+    "matrix",
+    "sprout",
+    "close",
+    "scar",
+    "keloid"
+  ],
+  "pics": [
+    6,
+    4,
+    6,
+    0,
+    4,
+    1,
+    2,
+    3
+  ]
+}

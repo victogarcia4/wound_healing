@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Wound healing · Dr. Garcia</title>
+    <meta
+      name="description"
+      content="Why can one scrape stay dry while another leaves a spot of blood?"
+    />
+    <meta name="theme-color" content="#f3f7f9" />
+    <link rel="icon" href="mark.svg" />
+    <link rel="stylesheet" href="assets/lsc-brand.css" />
+    <link rel="stylesheet" href="style.css" />
+    <script
+      defer
+      src="assets/lsc-accessibility.js"
+      data-storage-key="wound_healing-a11y-v1"
+    ></script>
+    <script defer src="data.js"></script>
+    <script defer src="descriptions.js"></script>
+    <script defer src="atlas.js"></script>
+    <script defer src="study.js"></script>
+  </head>
+  <body class="lsc-product">
+    <a class="lsc-skip" href="#journey">Skip to animation</a>
+    <header>
+      <div class="wrap row">
+        <img src="mark.svg" width="54" height="54" alt="" />
+        <div class="grow">
+          <p class="eyebrow">BIOL 2401 &nbsp; / &nbsp; Chapter 6</p>
+          <h1>Wound healing <span>From clot to scar</span></h1>
+        </div>
+        <a class="studyLink" href="#lab">Activities</a>
+        <button id="script" class="plain" aria-haspopup="dialog">
+          Transcript
+        </button>
+        <button id="keys" class="plain" aria-haspopup="dialog">
+          Shortcuts
+        </button>
+        <button data-lsc-a11y-open hidden aria-haspopup="dialog">
+          Accessibility
+        </button>
+      </div>
+    </header>
+    <main class="wrap" id="journey" tabindex="-1">
+      <div class="layout">
+        <section class="viewer" aria-label="Narrated journey">
+          <video
+            id="film"
+            controls
+            playsinline
+            preload="metadata"
+            poster="media/scene0.jpg"
+            aria-label="Wound healing, narrated in English"
+            src="media/lesson.mp4"
+          >
+            <track
+              kind="captions"
+              srclang="en"
+              label="English"
+              src="media/English.vtt"
+            />
+          </video>
+          <div id="still" hidden>
+            <img alt="" /><audio
+              id="listen"
+              controls
+              preload="none"
+              src="media/lesson.mp4"
+              aria-label="Listen with chapter stills"
+            ></audio>
+          </div>
+          <div class="bar row">
+            <button id="watch" class="primary">Play journey</button>
+            <label
+              >Speed
+              <select id="rate" aria-label="Playback speed">
+                <option>0.5×</option>
+                <option>0.75×</option>
+                <option selected>1×</option>
+                <option>1.25×</option>
+                <option>1.5×</option>
+                <option>2×</option>
+              </select></label
+            >
+            <button id="cc" aria-pressed="false" aria-label="CC · English captions">
+              CC
+            </button>
+            <button id="motion" class="plain" aria-pressed="false">
+              Still frames
+            </button>
+          </div>
+          <div class="live">
+            <p class="eyebrow" id="where">A cut reaches the dermis</p>
+            <p id="words">
+              Why can one scrape stay dry while another leaves a spot of blood?
+            </p>
+          </div>
+        </section>
+        <nav aria-label="Journey chapters" class="rail">
+          <div class="row">
+            <h2 class="grow">Chapters</h2>
+            <span class="duration">02:47</span>
+          </div>
+          <div id="chapters"></div>
+        </nav>
+      </div>
+      <noscript
+        ><p>
+          Use the video controls to play.
+          <a href="transcript.txt">Read the full transcript</a>. Interactive
+          activities require JavaScript.
+        </p></noscript
+      >
+      <section id="lab" tabindex="-1" class="lab" aria-label="Study activities">
+        <div class="modes row">
+          <button aria-pressed="true" data-view="identify">
+            Identify a model
+          </button>
+          <button aria-pressed="false" data-view="match">
+            Match functions
+          </button>
+          <button aria-pressed="false" data-view="explore">Interactive atlas</button>
+          <button aria-pressed="false" data-view="case">What if…?</button>
+          <button aria-pressed="false" data-view="check">Practice quiz</button>
+        </div>
+        <section id="identify" class="pane activity">
+          <img id="specimen" alt="" class="micro" />
+          <div id="idRound"></div>
+        </section>
+        <section id="match" class="activity" hidden>
+          <div id="jobRound"></div>
+        </section>
+        <section id="explore" class="activity pane" hidden>
+          <a id="full" target="_blank" rel="noopener"
+            ><img class="micro" alt="" id="atlasPic" />Open larger image in a
+            new tab</a
+          >
+          <div>
+            <h2>Explore 14 views</h2>
+            <label for="slide">Choose a model or reference</label>
+            <select id="slide"></select>
+            <div aria-live="polite" id="facts"></div>
+            <div class="row">
+              <button id="prevSlide">Previous view</button
+              ><button id="nextSlide">Next view</button
+              ><button id="revisit">Review in video</button>
+            </div>
+          </div>
+        </section>
+        <section id="case" class="activity pane" hidden>
+          <img id="casepic" alt="" />
+          <div>
+            <div class="row"><h2 class="grow">Predict the outcome</h2><button id="caseReset">Restart</button></div>
+            <label for="condition">Change one condition</label>
+            <select id="condition"></select>
+            <p id="predict"></p>
+            <button id="reveal" aria-expanded="false" aria-controls="effect">
+              Reveal explanation
+            </button>
+            <div id="effect" hidden>
+              <p id="result"></p>
+              <audio
+                id="explain"
+                controls
+                preload="none"
+                aria-label="Listen to the explanation"
+              ></audio>
+            </div>
+          </div>
+        </section>
+        <section id="check" class="activity" hidden>
+          <div id="testRound"></div>
+        </section>
+      </section>
+      <details>
+        <summary>How to read these models and slides</summary>
+        <p>
+          The left side shows an animated model. The reference on the right shows normal anatomy for comparison. Injury patterns, color, scale and time are simplified. Moving particles illustrate flow, signals or growth as described in each scene. These examples are for anatomy practice and cannot diagnose an injury.</p>
+        <p>Choose a chapter to move the player. In Identify, use the unlabeled model to answer eight questions. Match functions and Practice quiz also count first attempts. You can retry, restart or consult the atlas without losing your place. In What if…?, make a prediction before playing the explanation.</p>
+      </details>
+      <details>
+        <summary>Study resources and credits</summary>
+        <p>
+          <a href="transcript.txt">Descriptive transcript</a> ·
+          <a download href="media/English.vtt">English captions</a> ·
+          <a download href="media/lesson.mp4">Download the 720p video</a>
+        </p>
+        <p>
+          Course reading · OpenStax, <cite>Anatomy and Physiology 2e</cite>, sections <a href="https://openstax.org/books/anatomy-and-physiology-2e/pages/4-6-tissue-injury-and-aging">4.6</a>, <a href="https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin">5.1</a>, <a href="https://openstax.org/books/anatomy-and-physiology-2e/pages/5-4-diseases-disorders-and-injuries-of-the-integumentary-system">5.4</a>.</p>
+        <p>
+          English narration uses Kokoro af_heart.
+        </p>
+      </details>
+    </main>
+    <footer class="lsc-credit-band">
+      <div class="wrap lsc-credit-row">
+        <div class="lsc-logo-space">
+          <img
+            src="assets/lsc-north-harris.png"
+            class="lsc-logo"
+            alt="Lone Star College-North Harris"
+          />
+        </div>
+        <img
+          class="lsc-author-photo"
+          src="assets/author-victor-garcia.png"
+          alt=""
+        />
+        <div class="lsc-credit-text">
+          <p>Created by</p>
+          <p class="lsc-credit-name">Dr. Victor Garcia Martinez, MSN-FNP, RN</p>
+          <p>Associate Professor</p>
+          <p>Lone Star College-North Harris</p>
+        </div>
+      </div>
+      <div class="wrap">
+        <details>
+          <summary>Accessibility &amp; ADA support</summary>
+          <p>
+            This teaching resource is designed to support equitable access, with
+            WCAG 2.2 Level AA as its accessibility target. The Accessibility
+            controls let you adjust text size, spacing, contrast, link emphasis
+            and motion. You can also use your browser's zoom and assistive
+            technology.
+          </p>
+          <p>
+            If you encounter a barrier or need an alternative format, notify
+            your instructor and identify the affected page or activity. For
+            formal accommodations under the ADA or Section 504, contact
+            <a
+              href="https://www.lonestar.edu/accessibility-services-resources.htm"
+              >Lone Star College Accessibility Services and Resources</a
+            >. Accessibility preferences do not replace approved academic
+            accommodations.
+          </p>
+        </details>
+      </div>
+    </footer>
+    <dialog id="modal" aria-labelledby="dialogtitle">
+      <div class="row">
+        <h2 id="dialogtitle" class="grow"></h2>
+        <button id="close" autofocus>Close</button>
+      </div>
+      <div id="inside"></div>
+    </dialog>
+  </body>
+</html>
