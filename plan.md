@@ -1,5 +1,11 @@
 # Wound healing · Lesson plan
 
+## Production · December 15, 2026
+
+[Open the live lesson](https://dr-garcia-wound-healing.netlify.app/) · [GitHub](https://github.com/victogarcia4/wound_healing) · [Chapter 6 portal](https://dr-garcia-integumentary-system.netlify.app/)
+
+Netlify publishes the `app` directory automatically from `main`. In production, Chrome played the 720p video, loaded 46 English caption cues, tested all 8 scene links, and exercised speed, transcript seeking and listening mode. All five study activities, 14 atlas views, four case recordings, scoring, retries and resets were checked. Keyboard, narrow-screen and enlarged-text checks passed. The six axe scans reported no violations under the selected rules. Checks also verified the published video size, byte-range seeking, caption files and transcripts. Automated checks do not establish full accessibility. Screen reader and physical device review are still advisable.
+
 Explain how hemostasis, inflammation, new tissue formation and remodeling overlap. Distinguish a keloid from a hypertrophic scar.
 
 Start by asking students to consider the opening question. “Why can one scrape stay dry while another leaves a spot of blood?” Pause before the last scene and invite a prediction.
@@ -23,4 +29,4 @@ Use the atlas to compare models with anatomical references. Ask students to iden
 
 OpenStax, *Anatomy and Physiology 2e*, sections [4.6](https://openstax.org/books/anatomy-and-physiology-2e/pages/4-6-tissue-injury-and-aging), [5.1](https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin), [5.4](https://openstax.org/books/anatomy-and-physiology-2e/pages/5-4-diseases-disorders-and-injuries-of-the-integumentary-system).
 
-Instructor approved the videos on December 15, 2026. [Source repository](https://github.com/victogarcia4/wound_healing) · Production branch `main`.
+Instructor approved the videos on December 15, 2026.
